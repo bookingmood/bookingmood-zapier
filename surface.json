@@ -3,11 +3,38 @@
     "api_key"
   ],
   "triggers": {
+    "activity_logList": "hidden",
     "api_requestsList": "hidden",
     "attribute_optionsList": "hidden",
     "attributesList": "hidden",
+    "booking_change_requestsList": "hidden",
     "booking_detailsList": "hidden",
-    "booking_updatesList": "hidden",
+    "booking_price_snapshotsList": "hidden",
+    "bookingChangeRequestsApproved": {
+      "label": "Booking Change Request Approved",
+      "description": "Triggers when a change request is approved.",
+      "inputFields": []
+    },
+    "bookingChangeRequestsCreated": {
+      "label": "New Booking Change Request",
+      "description": "Triggers when a guest requested a change to their booking.",
+      "inputFields": []
+    },
+    "bookingChangeRequestsRejected": {
+      "label": "Booking Change Request Rejected",
+      "description": "Triggers when a change request is rejected.",
+      "inputFields": []
+    },
+    "bookingChangeRequestsUpdated": {
+      "label": "Updated Booking Change Request",
+      "description": "Triggers when a change request is updated.",
+      "inputFields": []
+    },
+    "bookingChangeRequestsWithdrawn": {
+      "label": "Booking Change Request Withdrawn",
+      "description": "Triggers when a guest withdrew their change request.",
+      "inputFields": []
+    },
     "bookingsCreated": {
       "label": "New Booking",
       "description": "Triggers when a booking is created.",
@@ -20,8 +47,8 @@
       "inputFields": []
     },
     "calendar_event_notesList": "hidden",
-    "calendar_event_updatesList": "hidden",
     "calendar_eventsList": "hidden",
+    "calendar_feed_readsList": "hidden",
     "calendarEventsCancelled": {
       "label": "Calendar Event Cancelled",
       "description": "Triggers when a calendar event is cancelled.",
@@ -89,7 +116,7 @@
     "message_eventsList": "hidden",
     "message_templatesList": "hidden",
     "messagesList": "hidden",
-    "organization_calendar_logsList": "hidden",
+    "organization_snapshotsList": "hidden",
     "organizationsList": "hidden",
     "paddle_plansList": "hidden",
     "paddle_subscriptionsList": "hidden",
@@ -114,7 +141,6 @@
     "pricelabs_pricingList": "hidden",
     "pricing_widgetsList": "hidden",
     "product_attribute_optionsList": "hidden",
-    "product_calendar_logsList": "hidden",
     "product_message_templatesList": "hidden",
     "product_reply_to_addressesList": "hidden",
     "product_servicesList": "hidden",
@@ -201,6 +227,7 @@
         "note text required"
       ]
     },
+    "calendar_eventsCreate": "hidden",
     "calendar_eventsUpdate": {
       "label": "Update Calendar Event",
       "description": "Updates a calendar event, for example to confirm or cancel it, or to change its dates.",
@@ -225,7 +252,7 @@
         "last_name string",
         "email string",
         "phone string",
-        "language string 32 choices",
+        "language string",
         "company_name string",
         "street string",
         "street2 string",
@@ -247,7 +274,7 @@
         "last_name string",
         "email string",
         "phone string",
-        "language string 32 choices",
+        "language string",
         "company_name string",
         "street string",
         "street2 string",
@@ -287,7 +314,7 @@
       "inputFields": [
         "email string required",
         "name string",
-        "language string 32 choices"
+        "language string 0 choices"
       ]
     },
     "invoicesCreate": "hidden",
